@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.vscode
+data
+tickets
+
+# Configuração local
+.env
+
+# Dados gerados (lake, bancos)
+data/*
+!data/.gitkeep
+
+# dbt
+dbt_loja/target/
+dbt_loja/dbt_packages/
+dbt_loja/logs/
+logs/
+
+# Sistema
+.DS_Store
+Thumbs.db
