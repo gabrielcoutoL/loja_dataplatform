@@ -35,9 +35,9 @@ UFS = [
 ]
 STATUS_PEDIDO = ["pendente", "pago", "enviado", "entregue", "cancelado"]
 CANAIS_VENDA = ["site", "app", "marketplace"]
-METODOS_PAGAMENTOS = []
-STATUS_PAGAMENTOS = []
-CATEGORIAS_PRODUTOS = []
+METODOS_PAGAMENTOS = ["cartao", "pix", "boleto", "voucher"]
+STATUS_PAGAMENTOS = ["aprovado", "recusado", "estornado"]
+CATEGORIAS_PRODUTOS = ["vestuario", "calcados", "acessorios", "casa", "eletronicos"]
 
 
 class Clientes(pa.DataFrameModel):
